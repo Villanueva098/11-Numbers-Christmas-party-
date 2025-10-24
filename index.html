@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Class 11-Numbers Christmas Party</title>
   <style>
     body {
@@ -15,7 +15,7 @@
     header {
       text-align: center;
       padding: 20px;
-      background: rgba(0,0,0,0.2);
+      background: rgba(0, 0, 0, 0.2);
     }
     header h1 {
       margin: 0;
@@ -38,7 +38,7 @@
       padding: 30px 10px;
     }
     section {
-      background: rgba(0,0,0,0.25);
+      background: rgba(0, 0, 0, 0.25);
       margin: 15px auto;
       padding: 15px;
       border-radius: 10px;
@@ -51,17 +51,29 @@
       margin: 10px 0;
     }
     footer {
-      background: rgba(0,0,0,0.3);
+      background: rgba(0, 0, 0, 0.3);
       text-align: center;
       padding: 15px;
       font-size: 14px;
       color: #ffe;
     }
+    input, button {
+      padding: 8px;
+      margin-top: 8px;
+      border-radius: 5px;
+      border: none;
+    }
+    button {
+      background-color: #ffe66d;
+      color: #330000;
+      font-weight: bold;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
   <header>
-    <h1> Class 11-Numbers Christmas Party </h1>
+    <h1>🎄 Class 11-Numbers Christmas Party 🎄</h1>
     <p>Let’s celebrate friendship, fun, and holiday cheer together!</p>
   </header>
 
@@ -69,19 +81,20 @@
     <a href="#details">Details</a>
     <a href="#activities">Activities</a>
     <a href="#contact">Contact</a>
+    <a href="#rsvp">RSVP</a>
   </nav>
 
   <main>
     <section id="details">
-      <h2>Party Details</h2>
+      <h2>📅 Party Details</h2>
       <p><strong>Date:</strong> December 19, 2025</p>
-      <p><strong>Time:</strong> 7:30 AM – 12:30 PM</p>
-      <p><strong>Venue:</strong> School Auditorium, Main Building</p>
-      <img src="https://continued-harlequin-mgbmltpu5p.edgeone.app/images%20(33).jpeg" alt="Christmas Party Poster">
+      <p><strong>Time:</strong> 5:30 PM – 9:00 PM</p>
+      <p><strong>Venue:</strong> Ramos Building, Room 403 – Unida Christian Colleges</p>
+      <img src="https://shiny-magenta-c1umqdw7bb.edgeone.app/images%20(33).jpeg" alt="Christmas Party Poster — Class 11-Numbers">
     </section>
 
     <section id="activities">
-      <h2>Highlights</h2>
+      <h2>🎁 Highlights</h2>
       <ul style="text-align:left;display:inline-block;">
         <li>Gift Exchange (Secret Santa)</li>
         <li>Games and Prizes</li>
@@ -91,10 +104,19 @@
     </section>
 
     <section id="contact">
-      <h2> Contact Info</h2>
+      <h2>📞 Contact Info</h2>
       <p><strong>Adviser:</strong> Miss Joyce Ann Alegria</p>
-      <p><strong>Class President:</strong> Ana dela Cruz – 0917-555-0199</p>
-      <p>Please RSVP by <strong>December 10, 2025</strong></p>
+      <p><strong>Class President:</strong> JP Lanawan</p>
+    </section>
+
+    <section id="rsvp">
+      <h2>📝 RSVP</h2>
+      <p>Please RSVP by <strong>December 10, 2025</strong> to confirm your attendance.</p>
+      <form onsubmit="alert('Thank you for your RSVP!'); return false;">
+        <input type="text" placeholder="Your Name" required>
+        <br>
+        <button type="submit">Submit RSVP</button>
+      </form>
     </section>
   </main>
 
